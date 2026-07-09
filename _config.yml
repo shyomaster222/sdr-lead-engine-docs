@@ -1,0 +1,10 @@
+title: SDR Lead Engine
+description: How we built, hardened, and scaled the HBOT outbound sourcing pipeline — and how to iterate on it.
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+search_enabled: true
+heading_anchors: true
+baseurl: "/sdr-lead-engine-docs"
+color_scheme: dark
+footer_content: "Internal process documentation. The repository itself is private; this site is intentionally sanitized — no credentials, hosts, or personal data."
